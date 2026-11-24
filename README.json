@@ -1212,7 +1212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T09:42:51.253Z",
+    "last_updated": "2026-11-24T11:34:13.364Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of recent and past chart understanding work based on our IEEE TKDE survey paper: From Pixels to Insights: A Survey on Automatic Chart Understanding in the Era of Large Foundation Models.",
@@ -1224,7 +1224,7 @@
       "open_issues": 4,
       "owner": "khuangaf",
       "repo": "Awesome-Chart-Understanding",
-      "stars": 240,
+      "stars": 241,
       "topics": [
         "awesome-list",
         "chart-captioning",
