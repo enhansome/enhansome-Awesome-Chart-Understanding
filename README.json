@@ -21,7 +21,7 @@
                 "open_issues": 11,
                 "owner": "vis-nlp",
                 "repo": "ChartQA",
-                "stars": 267,
+                "stars": 268,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:20:23.924Z"
@@ -98,7 +98,7 @@
                 "open_issues": 0,
                 "owner": "findalexli",
                 "repo": "SciGraphQA",
-                "stars": 43,
+                "stars": 44,
                 "topics": [
                   "datasets",
                   "llm",
@@ -599,7 +599,7 @@
                     "open_issues": 58,
                     "owner": "google-research",
                     "repo": "tapas",
-                    "stars": 1202,
+                    "stars": 1203,
                     "topics": [
                       "nlp-machine-learning",
                       "question-answering",
@@ -625,7 +625,7 @@
                     "open_issues": 11,
                     "owner": "vis-nlp",
                     "repo": "ChartQA",
-                    "stars": 267,
+                    "stars": 268,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:20:23.924Z"
@@ -1050,7 +1050,7 @@
                 "open_issues": 1140,
                 "owner": "haotian-liu",
                 "repo": "LLaVA",
-                "stars": 25092,
+                "stars": 25091,
                 "topics": [
                   "chatbot",
                   "chatgpt",
@@ -1212,7 +1212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T11:34:13.364Z",
+    "last_updated": "2026-11-25T10:24:12.737Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of recent and past chart understanding work based on our IEEE TKDE survey paper: From Pixels to Insights: A Survey on Automatic Chart Understanding in the Era of Large Foundation Models.",

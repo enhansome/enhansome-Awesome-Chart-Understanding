@@ -1,6 +1,6 @@
 # Awesome Chart Understanding with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 541,969 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 542,535 | 🐛 103 | 📅 2026-09-02
 [![PRWelcome](https://img.shields.io/badge/PRs-Welcome-red)](https://img.shields.io/badge/PRs-Welcome-red)
 [![arXiv](https://img.shields.io/badge/arXiv-2403.12027-b31b1b.svg?style=flat)](https://arxiv.org/abs/2403.12027)
 
@@ -38,7 +38,7 @@ A curated list of recent and past chart understanding work based on our IEEE TKD
 * **ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning.**
 
   *Ahmed Masry, Xuan Long Do, Jia Qing Tan, Shafiq Joty, Enamul Hoque.* <img src='https://img.shields.io/badge/ACL_Findings-2022-yellow'> <a href='https://aclanthology.org/2022.findings-acl.177/'><img src='https://img.shields.io/badge/PDF-blue'></a>
-  [<img src='https://img.shields.io/badge/Dataset-red'>](https://github.com/vis-nlp/ChartQA) ⭐ 267 | 🐛 11 | 🌐 Python | 📅 2025-04-18
+  [<img src='https://img.shields.io/badge/Dataset-red'>](https://github.com/vis-nlp/ChartQA) ⭐ 268 | 🐛 11 | 🌐 Python | 📅 2025-04-18
 
 * **MMC: Advancing Multimodal Chart Understanding with Large-scale Instruction Tuning.**
 
@@ -53,7 +53,7 @@ A curated list of recent and past chart understanding work based on our IEEE TKD
 * **SciGraphQA: A Large-Scale Synthetic Multi-Turn Question-Answering Dataset for Scientific Graphs.**
 
   *Shengzhi Li, Nima Tajbakhsh.* <img src='https://img.shields.io/badge/Arxiv-2023-yellow'> <a href='https://arxiv.org/abs/2308.03349'><img src='https://img.shields.io/badge/PDF-blue'></a>
-  [<img src='https://img.shields.io/badge/Dataset-red'>](https://github.com/findalexli/SciGraphQA) ⭐ 43 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-10-25
+  [<img src='https://img.shields.io/badge/Dataset-red'>](https://github.com/findalexli/SciGraphQA) ⭐ 44 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-10-25
 
 * **DVQA: Understanding Data Visualizations via Question Answering.**
 
@@ -250,7 +250,7 @@ A curated list of recent and past chart understanding work based on our IEEE TKD
 * **ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning.**
 
   *Ahmed Masry, Xuan Long Do, Jia Qing Tan, Shafiq Joty, Enamul Hoque.* <img src='https://img.shields.io/badge/ACL_Findings-2022-yellow'> <a href='https://aclanthology.org/2022.findings-acl.177/'><img src='https://img.shields.io/badge/PDF-blue'></a>
-  [<img src='https://img.shields.io/badge/Model-green'>](https://github.com/vis-nlp/ChartQA) ⭐ 267 | 🐛 11 | 🌐 Python | 📅 2025-04-18
+  [<img src='https://img.shields.io/badge/Model-green'>](https://github.com/vis-nlp/ChartQA) ⭐ 268 | 🐛 11 | 🌐 Python | 📅 2025-04-18
 
 * **STL-CQA: Structure-based Transformers with Localization and Encoding for Chart Question Answering.**
 
@@ -406,7 +406,7 @@ A curated list of recent and past chart understanding work based on our IEEE TKD
 * **Visual Instruction Tuning.**
 
   *Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee.* <img src='https://img.shields.io/badge/NeurIPS-2023-yellow'> <a href='https://arxiv.org/abs/2304.08485'><img src='https://img.shields.io/badge/PDF-blue'></a>
-  [<img src='https://img.shields.io/badge/Model-green'>](https://github.com/haotian-liu/LLaVA) ⭐ 25,092 | 🐛 1,140 | 🌐 Python | 📅 2024-08-12
+  [<img src='https://img.shields.io/badge/Model-green'>](https://github.com/haotian-liu/LLaVA) ⭐ 25,091 | 🐛 1,140 | 🌐 Python | 📅 2024-08-12
 
 * **SPHINX: The Joint Mixing of Weights, Tasks, and Visual Embeddings for Multi-modal Large Language Models.**
 
@@ -475,4 +475,4 @@ A curated list of recent and past chart understanding work based on our IEEE TKD
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
