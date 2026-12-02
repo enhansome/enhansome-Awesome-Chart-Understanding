@@ -21,7 +21,7 @@
                 "open_issues": 11,
                 "owner": "vis-nlp",
                 "repo": "ChartQA",
-                "stars": 268,
+                "stars": 269,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:20:23.924Z"
@@ -625,7 +625,7 @@
                     "open_issues": 11,
                     "owner": "vis-nlp",
                     "repo": "ChartQA",
-                    "stars": 268,
+                    "stars": 269,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:20:23.924Z"
@@ -794,7 +794,7 @@
                 "open_issues": 73,
                 "owner": "X-PLUG",
                 "repo": "mPLUG-DocOwl",
-                "stars": 2404,
+                "stars": 2405,
                 "topics": [
                   "chart-understanding",
                   "document-understanding",
@@ -843,7 +843,7 @@
                 "open_issues": 7,
                 "owner": "tingxueronghua",
                 "repo": "ChartLlama-code",
-                "stars": 255,
+                "stars": 254,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:20:23.924Z"
@@ -1050,7 +1050,7 @@
                 "open_issues": 1140,
                 "owner": "haotian-liu",
                 "repo": "LLaVA",
-                "stars": 25098,
+                "stars": 25100,
                 "topics": [
                   "chatbot",
                   "chatgpt",
@@ -1190,7 +1190,7 @@
                 "open_issues": 73,
                 "owner": "X-PLUG",
                 "repo": "mPLUG-DocOwl",
-                "stars": 2404,
+                "stars": 2405,
                 "topics": [
                   "chart-understanding",
                   "document-understanding",
@@ -1212,7 +1212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:02:27.497Z",
+    "last_updated": "2026-12-02T23:20:00.443Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of recent and past chart understanding work based on our IEEE TKDE survey paper: From Pixels to Insights: A Survey on Automatic Chart Understanding in the Era of Large Foundation Models.",
